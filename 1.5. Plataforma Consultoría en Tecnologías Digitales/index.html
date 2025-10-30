@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ConsulTech</title>
+<link rel="icon" href="img/fondoHeader.jpg" type="image/x-icon">
+<link rel="stylesheet" href="estilos.css">
+
+</head>
+<body>
+<header>
+  <h1>ConsulTech -<em>Consultoría Tecnológica.</em></h1>
+  <nav>
+    <a href="nosotros.html">Quiénes somos</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="#casos-exito">Casos de Éxito</a>
+    <a href="#redes">Contacto</a>
+  </nav>
+</header>
+
+<div class="container">
+  <aside>
+    <h2>Solicitud de Asesoría</h2>
+    <form id="formAsesoria">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required />
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+      <label for="servicio">Servicio de interés:</label>
+      <select id="servicio" name="servicio" required>
+        <option value="">Seleccione...</option>
+        <option value="transformacion">Transformación Digital</option>
+        <option value="consultoria">Consultoría IT</option>
+        <option value="soporte">Soporte Técnico</option>
+      </select>
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="3"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </aside>
+
+  <main>
+    <section id="servicios">
+      <h2>Servicios</h2>
+      <div class="services">
+        <div class="service-item">
+          <div class="service-icon">💻</div>
+          <p>Consultoría IT</p><br>
+          <details>
+           <summary>Saber más...</summary>
+            <section>
+              <h4>Consultoría Tecnológica</h4>
+              <p>
+                En <strong>ConsulTech</strong> analizamos las necesidades de cada empresa para ofrecer asesoramiento estratégico que optimice la gestión y la implementación de soluciones tecnológicas.
+                Nuestro objetivo es guiarte en la toma de decisiones técnicas y digitales con un enfoque sostenible y adaptado a tu negocio.
+              </p>
+            </section>
+          </details>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">🔄</div>
+          <p>Transformación Digital</p>
+          <details>
+           <summary>Saber más...</summary>
+            <section>
+              <h4>Transformación Digital</h4>
+              <p>
+                Ayudamos a las organizaciones a evolucionar hacia modelos digitales más eficientes. En ConsulTech implementamos procesos automatizados, integración de sistemas y soluciones inteligentes
+                para mejorar la productividad y la experiencia del cliente.
+              </p>
+            </section>
+          </details>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">⚙️</div>
+          <p>Soporte Técnico</p><br>
+          <details>
+           <summary>Saber más...</summary>
+            <section>
+              <h4>Soporte Técnico</h4>
+              <p>
+                Nuestro equipo de técnicos especializados ofrece asistencia continua para garantizar el correcto funcionamiento de tus sistemas. 
+                Resolvemos incidencias, supervisamos la infraestructura y mantenemos tus servicios en perfecto estado para que puedas centrarte en tu negocio.
+              </p>
+            </section>
+          </details>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">☁️</div>
+          <p>Servicios en la Nube</p>
+          <details>
+           <summary>Saber más...</summary>
+            <section>
+              <h4>Servicios en la Nube</h4>
+              <p>
+                En ConsulTech gestionamos soluciones cloud seguras y escalables que permiten a las empresas trabajar de forma flexible y colaborativa.
+                Ofrecemos migraciones, administración de servidores, copias de seguridad y optimización de recursos para maximizar el rendimiento y la seguridad de tus datos.
+              </p>
+            </section>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="casos-exito">
+      <br>
+      <h2>Casos de Éxito</h2>
+      <!-- Carrusel con inputs y CSS -->
+      <div class="carousel-container">
+        <input type="radio" id="slide1" name="carousel" checked />
+        <input type="radio" id="slide2" name="carousel" />
+        <input type="radio" id="slide3" name="carousel" />
+      
+        <div class="slides">
+          <div class="slide" id="s1"><em>Raquel Gonzalez:</em> "Muy buena asesoría."</div>
+          <div class="slide" id="s2"><em>Laura Gutierrez:</em>"Servicio profesional."</div>
+          <div class="slide" id="s3"><em>Enrique Tostado:</em>"Recomendado al 100%."</div>
+        </div>
+      
+        <div class="controls">
+          <label for="slide1" class="control-btn">1</label>
+          <label for="slide2" class="control-btn">2</label>
+          <label for="slide3" class="control-btn">3</label>
+
+          
+        </div>
+      </div>
+
+    </section>
+
+    <section class="banner">
+      Oferta especial de lanzamiento: ¡10% de descuento en tu primera consultoría!
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <p>
+    <a href="#">Aviso Legal</a> | 
+    <a href="#">Política de Privacidad</a> | 
+    <a href="#">Términos y Condiciones</a>
+  </p>
+  <p id="redes">
+    Redes sociales: 
+    <a href="#">Facebook</a> - 
+    <a href="#">Twitter</a> - 
+    <a href="#">LinkedIn</a>
+  </p>
+</footer>
+
+</body>
+</html>
